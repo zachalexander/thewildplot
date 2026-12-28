@@ -1,14 +1,14 @@
 @font-face {
-	font-family: 'Bilbao';
-	src: url('/fonts/CSBilbao-Regular.woff2') format('woff2');
+	font-family: 'Century';
+	src: url('/fonts/CSCentury-Regular.woff2') format('woff2');
 	font-weight: 400;
 	font-style: normal;
 	font-display: swap;
 }
 
 @font-face {
-	font-family: 'Bilbao';
-	src: url('/fonts/CSBilbao-Italic.woff2') format('woff2');
+	font-family: 'Century';
+	src: url('/fonts/CSCentury-Italic.woff2') format('woff2');
 	font-weight: 400;
 	font-style: italic;
 	font-display: swap;
@@ -49,7 +49,7 @@
 	--tile-rust: #b4461b;
 
 	/* Type */
-	--font-display: 'Bilbao', 'Karla', system-ui, serif;
+	--font-display: 'Century', 'Karla', system-ui, serif;
 	--font-body: 'Karla', system-ui, sans-serif;
 	--font-sans: var(--font-body);
 	--font-serif: var(--font-display);

@@ -32,7 +32,7 @@
 		font-family: var(--font-display);
 		font-size: clamp(4.5rem, 14vw, 12rem);
 		line-height: 1;
-		letter-spacing: -0.02em;
+		letter-spacing: 0.05em;
 		color: #23304a;
 		-webkit-text-stroke: 4px var(--bg);
 		paint-order: stroke fill;
@@ -46,10 +46,11 @@
 		font-size: clamp(1.25rem, 3vw, 1.75rem);
 		line-height: 1.4;
 		color: #23304a;
-		-webkit-text-stroke: 2px var(--bg);
+		-webkit-text-stroke: 3px var(--bg);
 		paint-order: stroke fill;
+		font-weight: 700;
 		max-width: 540px;
-		letter-spacing: 0.01em;
+		letter-spacing: 0.05em;
 	}
 
 	.hero-rule {
@@ -82,6 +83,18 @@
 		.hero {
 			min-height: 80vh;
 			background-size: 160% auto;
+			background-position: center 30%;
+			justify-content: flex-start;
+			padding-top: 30vh;
+		}
+
+		.tagline {
+			margin-top: auto;
+			padding-bottom: 40px;
+		}
+
+		.hero-rule {
+			display: none;
 		}
 	}
 </style>
