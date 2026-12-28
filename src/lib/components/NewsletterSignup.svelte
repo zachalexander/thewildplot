@@ -40,6 +40,7 @@
 		font-family: var(--font-display);
 		font-weight: 800;
 		font-size: 1.25rem;
+		letter-spacing: 0.05em;
 		margin-bottom: 4px;
 	}
 

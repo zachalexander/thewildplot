@@ -48,7 +48,7 @@
 		font-family: var(--font-display);
 		font-weight: 800;
 		font-size: 1.125rem;
-		letter-spacing: -0.03em;
+		letter-spacing: 0.05em;
 		color: var(--text);
 	}
 
