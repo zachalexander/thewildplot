@@ -99,7 +99,7 @@
 
 		.hero-title {
 			font-size: clamp(4rem, 18vw, 8rem);
-			-webkit-text-stroke: 0;
+			-webkit-text-stroke: 1px #23304a;
 			letter-spacing: normal;
 			color: #23304a;
 		}
