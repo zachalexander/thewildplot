@@ -81,16 +81,29 @@
 
 	@media (max-width: 640px) {
 		.hero {
-			min-height: 80vh;
-			background-size: 160% auto;
-			background-position: center 30%;
+			min-height: auto;
+			background-size: 100% auto;
+			background-position: center top;
+			background-color: var(--bg);
 			justify-content: flex-start;
-			padding-top: 30vh;
+			padding: 90vw var(--gutter, 24px) 40px;
+		}
+
+		.hero-title {
+			font-size: 7rem;
+			-webkit-text-stroke: 0;
+			letter-spacing: normal;
+			color: #23304a;
 		}
 
 		.tagline {
-			margin-top: auto;
-			padding-bottom: 40px;
+			margin-top: 16px;
+			-webkit-text-stroke: 0;
+			font-size: 1.1rem;
+			font-family: var(--font-body);
+			font-weight: 400;
+			letter-spacing: normal;
+			padding: 0 24px;
 		}
 
 		.hero-rule {
