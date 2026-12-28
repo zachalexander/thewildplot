@@ -1,68 +1,64 @@
 <script>
 	import OgMeta from '$lib/components/OgMeta.svelte';
-	import StoryGrid from '$lib/components/StoryGrid.svelte';
-	import { stories } from '$lib/stories/index.js';
 </script>
 
-<OgMeta title="The Wild Plot" description="Visual essays by Zach Alexander." />
+<OgMeta title="The Wild Plot" description="Hand-drawn stories from real data about the lives we actually live." />
 
 <main class="home">
 	<section class="hero">
-		<div class="hero-overlay">
-			<h1 class="wordmark"><img src="/wildplot.png" alt="the wild plot" class="hero-logo" /></h1>
-			<p class="tagline">Visual essays on the hidden patterns in everyday life.</p>
-		</div>
+		<h1 class="hero-title">The Wild Plot</h1>
+		<p class="tagline">Hand-drawn stories from real data about the lives we actually live.</p>
+		<div class="hero-rule"></div>
 	</section>
-
-	<div class="container">
-		<span class="section-eyebrow">Visual Essays</span>
-		<StoryGrid {stories} featureFirst showUpcoming showFilters={false} />
-	</div>
 </main>
 
 <style>
 	.hero {
 		position: relative;
-		height: 500vw;
-		background-image: url('/art/homepage-hero.png');
-		background-size: 100% auto;
-		background-repeat: no-repeat;
-		background-position: center top;
-		background-color: var(--paper, #f6f0e2);
 		display: flex;
-		align-items: flex-start;
+		flex-direction: column;
+		align-items: center;
 		justify-content: center;
+		min-height: 150vh;
+		padding: 0 var(--gutter, 24px);
+		text-align: center;
+		background: url('/art/homepage-hero-trees1.png') center 15% / 90% auto no-repeat;
+		background-color: var(--bg);
 	}
 
-
-	.hero-overlay {
+	.hero-title {
 		position: relative;
 		z-index: 1;
-		text-align: center;
-		padding: 48px var(--gutter, 24px) 0;
-	}
-
-	.wordmark {
-		line-height: 0;
-	}
-
-	.hero-logo {
-		display: inline-block;
-		width: 100%;
-		max-width: 320px;
-		height: auto;
-		filter: brightness(0);
-		opacity: 0.9;
+		font-family: var(--font-display);
+		font-size: clamp(4.5rem, 14vw, 12rem);
+		line-height: 1;
+		letter-spacing: -0.02em;
+		color: #23304a;
+		-webkit-text-stroke: 4px var(--bg);
+		paint-order: stroke fill;
 	}
 
 	.tagline {
-		margin-top: 12px;
-		font-size: 1.125rem;
-		line-height: 1.5;
-		color: var(--ink, #22211f);
-		max-width: 420px;
-		margin-left: auto;
-		margin-right: auto;
+		position: relative;
+		z-index: 1;
+		margin-top: 24px;
+		font-family: var(--font-display);
+		font-size: clamp(1.25rem, 3vw, 1.75rem);
+		line-height: 1.4;
+		color: #23304a;
+		-webkit-text-stroke: 2px var(--bg);
+		paint-order: stroke fill;
+		max-width: 540px;
+		letter-spacing: 0.01em;
+	}
+
+	.hero-rule {
+		position: relative;
+		z-index: 1;
+		width: 48px;
+		height: 1px;
+		background: var(--text-muted);
+		margin-top: 40px;
 	}
 
 	.container {
@@ -73,24 +69,19 @@
 
 	.section-eyebrow {
 		display: block;
-		margin-top: 48px;
-		margin-bottom: 24px;
-		font-size: 0.8125rem;
-		font-weight: 700;
+		margin-top: 80px;
+		margin-bottom: 32px;
+		font-size: 0.75rem;
+		font-weight: 500;
 		text-transform: uppercase;
-		letter-spacing: 0.08em;
-		color: var(--text-muted, #888);
+		letter-spacing: 0.14em;
+		color: var(--text-light);
 	}
 
 	@media (max-width: 640px) {
 		.hero {
-			background-size: 100% auto;
-			background-position: center bottom;
-			justify-content: center;
-		}
-
-		.hero-logo {
-			max-width: 240px;
+			min-height: 80vh;
+			background-size: 160% auto;
 		}
 	}
 </style>

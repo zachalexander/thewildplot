@@ -1,3 +1,19 @@
+@font-face {
+	font-family: 'Bilbao';
+	src: url('/fonts/CSBilbao-Regular.woff2') format('woff2');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Bilbao';
+	src: url('/fonts/CSBilbao-Italic.woff2') format('woff2');
+	font-weight: 400;
+	font-style: italic;
+	font-display: swap;
+}
+
 *,
 *::before,
 *::after {
@@ -33,7 +49,7 @@
 	--tile-rust: #b4461b;
 
 	/* Type */
-	--font-display: 'Bricolage Grotesque', 'Karla', system-ui, sans-serif;
+	--font-display: 'Bilbao', 'Karla', system-ui, serif;
 	--font-body: 'Karla', system-ui, sans-serif;
 	--font-sans: var(--font-body);
 	--font-serif: var(--font-display);
@@ -84,9 +100,6 @@ h4,
 h5,
 h6 {
 	font-family: var(--font-display);
-	font-weight: 800;
-	line-height: 1.05;
-	letter-spacing: -0.02em;
 }
 
 :focus-visible {
